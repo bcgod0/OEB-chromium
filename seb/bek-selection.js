@@ -1,0 +1,1 @@
+export function bekSettingsForVersion(e,o){const r="off"===e?o.defaultVersion:e;if(!o.versions.some(e=>e.buildVersion===r))throw new Error("Choose an available SEB version.");return{enabled:"off"!==e,buildVersion:r,mode:"automatic",browserExamKey:""}}
