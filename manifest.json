@@ -59,6 +59,10 @@
   ],
   "web_accessible_resources": [
     "seb/assets/startup.html",
+    "seb/assets/shell.html",
+    "seb/assets/shell.js",
+    "seb/assets/topbar.html",
+    "seb/assets/topbar.js",
     "seb/assets/taskbar.html",
     "seb/assets/colors.css",
     "seb/assets/startup.js",
