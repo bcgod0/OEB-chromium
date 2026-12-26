@@ -48,6 +48,8 @@
         "assistant/apply.js",
         "assistant/content.js",
         "seb/download-content.js",
+        "seb/launch-bridge-content.js",
+        "seb/page-fetch.js",
         "seb/content.js"
       ],
       "css": [
@@ -76,6 +78,7 @@
     "seb/icons/shutdown.svg",
     "seb/icons/wifi.svg",
     "seb/download-page.js",
+    "seb/launch-bridge-page.js",
     "seb/icons/aero_beam.cur",
     "seb/icons/aero_busy.ani",
     "seb/icons/aero_busy.cur",
